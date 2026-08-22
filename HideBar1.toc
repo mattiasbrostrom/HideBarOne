@@ -1,0 +1,6 @@
+## Interface: 120100
+## Title: Hide Bar 1
+## Notes: Hides Blizzard Action Bar 1
+## Author: Blameshift
+
+HideBar1.lua
